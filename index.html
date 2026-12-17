@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body onLoad="show()">
+    <div id="ncyu">
+      <img id="ico">
+    </div>
+<h2>NCYU公佈欄</h2>
+<h3>標題</h3>
+<input type="text" id="title" size="50"></input>
+<h3>內容</h3>
+<textarea id="content" cols="50" rows="8"></textarea>
+<br>
+<button id="btn">送出</button>
+<div id="list">
+  <div id="news">
+<h2>訊息看板</h2>
+<div class="text" id="wow"></div></br>
+<button onclick="stop()">停止</button>
+    <h2>期末考重要訊息</h2>
+    <p>全校期末考全面All Pass!</p><hr>
+  </div>
+</div>
+<h2>輸入成績看結果</h2>
+<form method="post" action="" name="inp" id="inp">
+請輸入你的成績:<input type="text" name="num" size="5" value=""/>
+<input type="button" name="sub" value="計算" onclick="haha()">
+結果是 : <input type="text" name="ans" size="20"/>
+</form>
+<img id="logo" src="https://raw.githubusercontent.com/sh1nnnn67/shin/refs/heads/main/b2460010a33d025691f0b7023fc46e12.webp" width="150px" alt="kuyaya">
+    <script src="./script.js"></script>
+  </body>
+</html>
